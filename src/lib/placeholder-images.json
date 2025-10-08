@@ -1,0 +1,76 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-1",
+      "description": "A vibrant platter of assorted Ivorian food.",
+      "imageUrl": "https://picsum.photos/seed/hero1/1200/800",
+      "imageHint": "Ivorian food platter"
+    },
+    {
+      "id": "restaurant-1",
+      "description": "The welcoming entrance of Maquis du Val restaurant.",
+      "imageUrl": "https://picsum.photos/seed/resto1/600/400",
+      "imageHint": "African restaurant interior"
+    },
+    {
+      "id": "restaurant-2",
+      "description": "A lively atmosphere at Chez Ambroise.",
+      "imageUrl": "https://picsum.photos/seed/resto2/600/400",
+      "imageHint": "restaurant ambiance"
+    },
+    {
+      "id": "restaurant-3",
+      "description": "The colorful exterior of allocodrome de Cocody.",
+      "imageUrl": "https://picsum.photos/seed/resto3/600/400",
+      "imageHint": "street food stall"
+    },
+    {
+      "id": "restaurant-4",
+      "description": "Elegant table setting at La Case Ebène.",
+      "imageUrl": "https://picsum.photos/seed/resto4/600/400",
+      "imageHint": "fine dining"
+    },
+    {
+      "id": "dish-atieke",
+      "description": "A delicious plate of Attiéké with grilled fish.",
+      "imageUrl": "https://picsum.photos/seed/food1/400/300",
+      "imageHint": "grilled fish cassava"
+    },
+    {
+      "id": "dish-kedjenou",
+      "description": "A steaming pot of chicken Kedjenou.",
+      "imageUrl": "https://picsum.photos/seed/food2/400/300",
+      "imageHint": "chicken stew"
+    },
+    {
+      "id": "dish-alloco",
+      "description": "Golden fried plantains, a classic Alloco dish.",
+      "imageUrl": "https://picsum.photos/seed/food3/400/300",
+      "imageHint": "fried plantain"
+    },
+    {
+      "id": "dish-garba",
+      "description": "A hearty serving of Garba, a popular Ivorian street food.",
+      "imageUrl": "https://picsum.photos/seed/food4/400/300",
+      "imageHint": "tuna cassava"
+    },
+    {
+      "id": "dish-foutou",
+      "description": "Foutou with a rich groundnut sauce.",
+      "imageUrl": "https://picsum.photos/seed/food5/400/300",
+      "imageHint": "pounded yam soup"
+    },
+    {
+      "id": "dish-poulet-braise",
+      "description": "Smoky and spicy grilled chicken, Ivorian style.",
+      "imageUrl": "https://picsum.photos/seed/food6/400/300",
+      "imageHint": "grilled chicken"
+    },
+    {
+      "id": "dish-poisson-braise",
+      "description": "Whole grilled tilapia with a side of vegetables.",
+      "imageUrl": "https://images.unsplash.com/photo-1656945764473-6157c129817e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxncmlsbGVkJTIwZmlzaHxlbnwwfHx8fDE3NTk3ODUzMzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "grilled fish"
+    }
+  ]
+}
